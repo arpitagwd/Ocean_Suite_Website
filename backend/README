@@ -1,0 +1,10 @@
+LOGIN ADMIN : USERNAME :admin@oceansuite.com
+              PASSWORD :admin123
+
+              then go to /admin  to see admin dashboard
+
+RUN :
+    -BACKEND : cd backend
+               node server.js
+    -FRONTEND :cd frontend
+               npm start
